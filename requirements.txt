@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+sentence-transformers
+requests
+pydantic
+google-genai
+python-dotenv

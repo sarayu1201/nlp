@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+nltk
+transformers
+torch
+fpdf
+scikit-learn
+language-tool-python
